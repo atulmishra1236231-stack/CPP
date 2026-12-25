@@ -6,11 +6,13 @@ public:
     int enroll;
     float gpa;
 };
-
+void pnt(Student s){
+    cout<<s.name<<"\n"<<s.enroll<<"\n"<<s.gpa; 
+}
 int main(){
     Student s1;
     s1.name = "Atul Mishra";
     s1.enroll = 123;
     s1.gpa = 8.5;
-    cout<<s1.name<<"\n"<<s1.enroll<<"\n"<<s1.gpa; 
+    pnt(s1);
 }
