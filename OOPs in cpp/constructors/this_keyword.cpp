@@ -11,12 +11,12 @@ class Boy{
         this->hight = hight;
     }
 
+    void pnt(){
+        cout<<name<<"\n"<<age<<"\n"<<hight<<endl; }
 };
-void pnt(Boy s){
-    cout<<s.name<<"\n"<<s.age<<"\n"<<s.hight<<endl; }
 int main(){
     Boy a("atul", 20, 5.5);
-    pnt(a);
+    a.pnt();
     
 
 }
